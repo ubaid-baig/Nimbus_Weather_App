@@ -1,17 +1,28 @@
-# weather_app
+# Nimbus
 
-A new Flutter project.
+A weather and city guide app made with Flutter. Browse cities around the world and see their current temperature.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Sign up and log in, with the login saved so you stay signed in
+- City list with current temperatures, loaded from the Nimbus API
+- Search cities and countries
+- Filter cities by region
+- More cities load automatically as you scroll
+- Map screen with your current location
 
-A few resources to get you started if this is your first Flutter project:
+## Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- GetX
+- http
+- shared_preferences
+- flutter_map and geolocator
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run the Project
+
+    git clone https://github.com/ubaid-baig/Nimbus_Weather_App.git
+    cd Nimbus_Weather_App
+    flutter pub get
+    flutter run
